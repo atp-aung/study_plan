@@ -7,7 +7,7 @@ import '../core/errors/database_initialization_exception.dart';
 
 class DatabaseHelper {
   static const String databaseName = 'personal_study_planner.db';
-  static const int databaseVersion = 1;
+  static const int databaseVersion = 2;
 
   Database? _database;
   Future<Database>? _openingDatabase;
